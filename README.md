@@ -18,6 +18,7 @@ cargo doc --no-deps --open
 | --- | --- |
 | `bst` | Treap, multiset |
 | `graph` | LCA, shortest paths (Dijkstra, Floyd, Johnson), topological order |
+| `hashmap` | Chaining (linked) map, linear probing map, cuckoo map |
 | `interval` | Segment tree, binary indexed tree |
 | `linked_list` | Singly/doubly linked, array-backed, tuple-based list |
 | `misc` | Binary heap, monotonic queue, union-find |
